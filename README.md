@@ -13,7 +13,7 @@ Manual allows you to set overall ratio of the decimate which will be applied to 
 
 ### How to use
 1. Create a dedicated collection for the proxy and assign it accordingly.
-2. Use either of the two modes.
-3. There are 3 button operators to generate the proxy: All, Collection, and Selected. (The collection requires you to select the collection from the outliner)
+2. Use either of the two modes (Auto or Manual)
+3. There are 2 button operators to generate the proxy: Build All or Build Selected
 4. Whenever you update the final mesh, you can re-run the operator again to regenerate the proxy.
 5. Use the Show Proxy button to toggle the proxy visibility.
